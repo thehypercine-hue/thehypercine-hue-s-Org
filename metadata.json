@@ -1,0 +1,7 @@
+{
+  "name": "Copy of MarketIQ - AI Trading Intelligence",
+  "description": "AI-powered trading intelligence PWA providing comprehensive chart analysis and trade planning for traders.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
